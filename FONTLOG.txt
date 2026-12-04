@@ -1,0 +1,29 @@
+FONTLOG for OARE Cuneiform
+==========================
+
+This file records where the font comes from and how it changes. See OFL.txt for the licence.
+
+Basic Font Information
+----------------------
+OARE Cuneiform is a cuneiform font in the Old Assyrian script of the merchant tablets from Kültepe (ancient Kanesh), 20th-18th centuries BCE. It is made for the Old Assyrian Research Environment (OARE), and it maps each sign to its standard Unicode code point (Cuneiform block, U+12000-U+123FF).
+
+Sources
+-------
+Each glyph is drawn from the line drawing of that sign in OARE's sign list, the images shown on the OARE website's Signs page. The drawings were vectorised with potrace and built into a TrueType font with fontTools (sources/build_font.py). The code point comes from OARE's sign list (sign.font_code).
+
+ChangeLog
+---------
+2026-12-04 (OARE) Version 1.000
+- First public release: 188 signs.
+- Licensed under the SIL Open Font License 1.1.
+- Glyphs that earlier internal builds had placed at private-use code points (E000-E010) for sign sequences have been removed. Those signs now show as their separate parts.
+
+Known limitations
+-----------------
+- Version 1.000 has one form per sign. Old Assyrian scribes wrote many variants.
+- Five drawings were left out because OARE's sign list gives them the same code point as another sign: NÍG/LIMMU, TI, ZA/LIMMU₅, ÁŠ/BANEŠ, ŠUBUR/ŠAḪ. Which drawing belongs at each code point is to be settled in OARE's data.
+- No kerning, no ligatures.
+
+Acknowledgements
+----------------
+The sign drawings were made for OARE's sign list by earlier members of the OARE project.
