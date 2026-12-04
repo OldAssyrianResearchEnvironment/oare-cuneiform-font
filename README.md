@@ -4,7 +4,7 @@ An Old Assyrian cuneiform font from the Old Assyrian Research Environment (OARE)
 
 ![The 20 most frequent signs in OARE's texts](specimen.png)
 
-**Version 1.000** · December 2026 · [SIL Open Font License 1.1](OFL.txt)
+**Version 1.001** · December 2026 · [SIL Open Font License 1.1](OFL.txt)
 
 Its glyphs are Edward Stratford's sign drawings for OARE (2021), also published as [OAsigns](https://github.com/OldAssyrianResearchEnvironment/OAsigns).
 
@@ -40,4 +40,4 @@ Future versions will add signs. They won't move a sign to another code point, an
 
 ## Licence
 
-Copyright 2026 Old Assyrian Research Environment (OARE). Licensed under the [SIL Open Font License, Version 1.1](OFL.txt). You may use, embed, modify and redistribute the font, including commercially, but may not sell the font by itself. Modified versions must keep this licence. There is no Reserved Font Name.
+Copyright 2021-2026 Edward Stratford. Licensed under the [SIL Open Font License, Version 1.1](OFL.txt). You may use, embed, modify and redistribute the font, including commercially, but may not sell the font by itself. Modified versions must keep this licence. There is no Reserved Font Name.

@@ -14,7 +14,7 @@ opts.glyph_names = True; opts.layout_features = ["*"]
 s = subset.Subsetter(opts); s.populate(unicodes=keep); s.subset(f)
 f["head"].fontRevision = float(version)
 names = {
-    0: "Copyright 2026 Old Assyrian Research Environment (OARE)",
+    0: "Copyright 2021-2026 Edward Stratford",
     1: "OARE Cuneiform",
     2: "Regular",
     3: f"{version};OARE;OARECuneiform-Regular",

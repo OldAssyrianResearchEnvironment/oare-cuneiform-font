@@ -13,6 +13,9 @@ Each glyph is drawn from Edward Stratford's line drawing of that sign, made in A
 
 ChangeLog
 ---------
+2026-12-04 (Edward Stratford) Version 1.001
+- Copyright holder changed to Edward Stratford, the author of the sign drawings. No glyph changes.
+
 2026-12-04 (OARE) Version 1.000
 - First public release: 188 signs.
 - Licensed under the SIL Open Font License 1.1.
