@@ -9,7 +9,7 @@ OARE Cuneiform is a cuneiform font in the Old Assyrian script of the merchant ta
 
 Sources
 -------
-Each glyph is drawn from the line drawing of that sign in OARE's sign list, the images shown on the OARE website's Signs page. The drawings were vectorised with potrace and built into a TrueType font with fontTools (sources/build_font.py). The code point comes from OARE's sign list (sign.font_code).
+Each glyph is drawn from Edward Stratford's line drawing of that sign, made in Adobe Illustrator in 2021 and shown on the OARE website's Signs page. The drawings are also published separately in the OAsigns repository (github.com/OldAssyrianResearchEnvironment/OAsigns) under CC BY-SA 4.0. Their author licenses this font made from them under the SIL Open Font License 1.1. The drawings were vectorised with potrace and built into a TrueType font with fontTools (sources/build_font.py). The code point comes from OARE's sign list (sign.font_code).
 
 ChangeLog
 ---------
@@ -26,4 +26,4 @@ Known limitations
 
 Acknowledgements
 ----------------
-The sign drawings were made for OARE's sign list by earlier members of the OARE project.
+Sign drawings: Edward Stratford (2021). Font build: OARE (2026).

@@ -6,6 +6,8 @@ An Old Assyrian cuneiform font from the Old Assyrian Research Environment (OARE)
 
 **Version 1.000** · December 2026 · [SIL Open Font License 1.1](OFL.txt)
 
+Its glyphs are Edward Stratford's sign drawings for OARE (2021), also published as [OAsigns](https://github.com/OldAssyrianResearchEnvironment/OAsigns).
+
 ## Coverage
 
 - **188 signs**, each at its standard Unicode code point in the Cuneiform block (U+12000 to U+123FF).
